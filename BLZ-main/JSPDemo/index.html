@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>请用 Tomcat 打开</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: linear-gradient(135deg, #f5efe4 0%, #dce8f6 100%);
+            color: #14213d;
+        }
+        .card {
+            width: min(760px, 100%);
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.14);
+        }
+        h1 { margin-top: 0; font-size: 2rem; }
+        p, li { line-height: 1.8; }
+        code {
+            background: rgba(15, 23, 42, 0.06);
+            padding: 2px 8px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>请不要用 Live Server 打开这个项目</h1>
+        <p>这是一个 JSP 项目，必须运行在 Tomcat 这类 Java Web 容器中。像 <code>127.0.0.1:5500</code> 这样的静态服务器不会执行 JSP，所以你会看到下载 <code>.jsp</code> 文件，而不是完整官网页面。</p>
+        <ul>
+            <li>正确入口：部署后访问 <code>http://localhost:8080/JSPDemo/</code> 或 <code>http://localhost:8080/JSPDemo/index.jsp</code>。</li>
+            <li>登录页文件：<code>webapp/login.jsp</code></li>
+            <li>官网首页文件：<code>webapp/index.jsp</code></li>
+            <li>注册页文件：<code>webapp/register.jsp</code></li>
+            <li>工作台文件：<code>webapp/dashboard.jsp</code></li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-card">
+            <div>
+                <div class="brand">
+                    <span class="brand-mark">心</span>
+                    <span class="brand-copy">
+                        <span>心晴疗愈</span>
+                        <small>让支持更温和，也更可持续</small>
+                    </span>
+                </div>
+                <p class="footer-copy">
+                    我们把心理疗愈平台拆成官网介绍、疗愈方案、资源中心与会员工作台四部分，让用户先理解、再体验、再持续使用。
+                </p>
+                <div class="copyright">© 2026 心晴疗愈 Demo. 这是一个用于课程/作品展示的原型站点。</div>
+            </div>
+
+            <div>
+                <h3>快速导航</h3>
+                <ul class="footer-links">
+                    <li><a href="index.jsp">首页</a></li>
+                    <li><a href="about.jsp">平台介绍</a></li>
+                    <li><a href="programs.jsp">疗愈方案</a></li>
+                    <li><a href="resources.jsp">资源中心</a></li>
+                    <li><a href="contact.jsp">联系我们</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>会员入口</h3>
+                <ul class="footer-links">
+                    <li><a href="login.jsp">登录账号</a></li>
+                    <li><a href="register.jsp">注册新用户</a></li>
+                    <li><a href="dashboard.jsp">进入工作台</a></li>
+                    <li><a href="logout.jsp">退出登录</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
