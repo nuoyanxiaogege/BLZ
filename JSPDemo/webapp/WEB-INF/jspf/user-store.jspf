@@ -1,0 +1,76 @@
+<%!
+    private Path getUserStorePath(ServletContext application) throws IOException {
+        String realPath = application.getRealPath("/WEB-INF/users.txt");
+        Path path;
+
+        if (realPath != null) {
+            path = Paths.get(realPath);
+        } else {
+            File tempDir = (File) application.getAttribute("javax.servlet.context.tempdir");
+            path = tempDir.toPath().resolve("users.txt");
+        }
+
+        Path parent = path.getParent();
+        if (parent != null && Files.notExists(parent)) {
+            Files.createDirectories(parent);
+        }
+
+        if (Files.notExists(path)) {
+            List<String> defaults = Arrays.asList(
+                "# username\tpassword",
+                "demo\tdemo123",
+                "admin\t123456"
+            );
+            Files.write(path, defaults, StandardCharsets.UTF_8, StandardOpenOption.CREATE);
+        }
+
+        return path;
+    }
+
+    private Map<String, String> loadUsers(ServletContext application) throws IOException {
+        Path path = getUserStorePath(application);
+        LinkedHashMap<String, String> users = new LinkedHashMap<String, String>();
+
+        for (String line : Files.readAllLines(path, StandardCharsets.UTF_8)) {
+            String trimmed = line == null ? "" : line.trim();
+            if (trimmed.isEmpty() || trimmed.startsWith("#")) {
+                continue;
+            }
+
+            String[] parts = trimmed.split("\\t", 2);
+            if (parts.length == 2) {
+                users.put(parts[0], parts[1]);
+            }
+        }
+
+        if (!users.containsKey("demo")) {
+            users.put("demo", "demo123");
+            saveUsers(application, users);
+        }
+
+        if (!users.containsKey("admin")) {
+            users.put("admin", "123456");
+            saveUsers(application, users);
+        }
+
+        return users;
+    }
+
+    private void saveUsers(ServletContext application, Map<String, String> users) throws IOException {
+        Path path = getUserStorePath(application);
+        List<String> lines = new ArrayList<String>();
+        lines.add("# username\tpassword");
+
+        for (Map.Entry<String, String> entry : users.entrySet()) {
+            lines.add(entry.getKey() + "\t" + entry.getValue());
+        }
+
+        Files.write(
+            path,
+            lines,
+            StandardCharsets.UTF_8,
+            StandardOpenOption.CREATE,
+            StandardOpenOption.TRUNCATE_EXISTING
+        );
+    }
+%>
