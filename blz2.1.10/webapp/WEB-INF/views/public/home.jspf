@@ -1,0 +1,98 @@
+<main class="home-page">
+    <section class="home-minimal-hero">
+        <div class="home-minimal-backdrop"></div>
+        <div class="container home-minimal-shell">
+            <div class="home-branding" aria-label="Emotional Healing">
+                <div class="home-branding-copy">
+                    <h1 class="home-branding-title">&#24515;&#24773;&#30103;&#24840;</h1>
+                    <div class="home-branding-actions">
+                        <a class="link-btn link-primary" href="chat.jsp?new=1">立即体验</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-gallery-shell">
+                <div class="home-gallery-glow"></div>
+                <div class="home-gallery-panel home-gallery-panel-back"></div>
+                <div class="home-gallery-panel home-gallery-panel-front"></div>
+
+                <section class="home-gallery" data-home-carousel aria-label="Homepage Carousel">
+                    <div class="home-gallery-viewport" data-home-viewport>
+                        <div class="home-gallery-track" data-home-track>
+                            <article class="home-gallery-slide" data-home-slide>
+                                <img src="assets/images/shouye2.jpg" alt="Psychology service slide" draggable="false">
+                            </article>
+                            <article class="home-gallery-slide" data-home-slide>
+                                <img src="assets/images/shouye3.png" alt="Emotional healing slide" draggable="false">
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="home-gallery-dots" aria-label="Carousel Navigation">
+                        <button class="home-gallery-dot is-active" type="button" data-home-dot="0" aria-label="Show slide 1" aria-pressed="true"></button>
+                        <button class="home-gallery-dot" type="button" data-home-dot="1" aria-label="Show slide 2" aria-pressed="false"></button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-service-showcase">
+        <div class="container">
+            <div class="home-service-intro">
+                <h2>专业心理服务</h2>
+                <p>针对情绪压力、亲密关系、个人成长、家庭支持等不同场景，提供更温和、更贴近真实需求的陪伴式服务入口。</p>
+            </div>
+
+            <div class="home-service-grid">
+                <article class="home-service-tile theme-blue">
+                    <span class="home-service-icon" aria-hidden="true">咨</span>
+                    <h3>心理咨询</h3>
+                    <p>围绕情绪困扰、压力调节与关系问题，提供更有针对性的支持与梳理。</p>
+                </article>
+
+                <article class="home-service-tile theme-gold">
+                    <span class="home-service-icon" aria-hidden="true">课</span>
+                    <h3>心理课程</h3>
+                    <p>从入门到进阶整理常见议题，帮助你循序渐进地理解自己、学习自助方法。</p>
+                </article>
+
+                <article class="home-service-tile theme-olive">
+                    <span class="home-service-icon" aria-hidden="true">伴</span>
+                    <h3>陪伴支持</h3>
+                    <p>在线下单次咨询之外，补上日常生活里更轻、更持续的支持与表达空间。</p>
+                </article>
+
+                <article class="home-service-tile theme-violet">
+                    <span class="home-service-icon" aria-hidden="true">AI</span>
+                    <h3>AI 咨询助理</h3>
+                    <p>24 小时提供基础陪伴与问题梳理，让你在想开口的时候能立刻开始对话。</p>
+                </article>
+
+                <article class="home-service-tile theme-rose">
+                    <span class="home-service-icon" aria-hidden="true">热</span>
+                    <h3>免费热线</h3>
+                    <p>整合紧急支持与公开求助入口，帮助用户在需要时快速找到更现实的帮助资源。</p>
+                </article>
+
+                <article class="home-service-tile theme-indigo">
+                    <span class="home-service-icon" aria-hidden="true">企</span>
+                    <h3>企业服务</h3>
+                    <p>支持员工情绪关怀、心理健康活动与日常减压场景，提升团队的恢复节奏。</p>
+                </article>
+
+                <article class="home-service-tile theme-mint">
+                    <span class="home-service-icon" aria-hidden="true">医</span>
+                    <h3>精神科顾问</h3>
+                    <p>当用户需要进一步了解医疗支持路径时，提供更清晰的转介方向与就医提示。</p>
+                </article>
+
+                <article class="home-service-tile theme-peach">
+                    <span class="home-service-icon" aria-hidden="true">测</span>
+                    <h3>心理测试</h3>
+                    <p>通过轻量测评与自我观察工具，帮助你更具体地认识当下的状态与变化。</p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
