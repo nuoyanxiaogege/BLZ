@@ -1,0 +1,117 @@
+<%
+String shouye2Version = "1";
+java.net.URL shouye2Url = application.getResource("/assets/images/shouye2.jpg");
+if (shouye2Url != null) {
+    long shouye2Modified = shouye2Url.openConnection().getLastModified();
+    if (shouye2Modified > 0L) {
+        shouye2Version = String.valueOf(shouye2Modified);
+    }
+}
+
+String shouye3Version = "1";
+java.net.URL shouye3Url = application.getResource("/assets/images/shouye3.png");
+if (shouye3Url != null) {
+    long shouye3Modified = shouye3Url.openConnection().getLastModified();
+    if (shouye3Modified > 0L) {
+        shouye3Version = String.valueOf(shouye3Modified);
+    }
+}
+%>
+<main class="home-page">
+    <section class="home-minimal-hero">
+        <div class="home-minimal-backdrop"></div>
+        <div class="container home-minimal-shell">
+            <div class="home-branding" aria-label="Emotional Healing">
+                <div class="home-branding-copy">
+                    <h1 class="home-branding-title">&#24515;&#24773;&#30103;&#24840;</h1>
+                    <div class="home-branding-actions">
+                        <a class="link-btn link-primary" href="chat.jsp?new=1">&#31435;&#21363;&#20307;&#39564;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-gallery-shell">
+                <div class="home-gallery-glow"></div>
+                <div class="home-gallery-panel home-gallery-panel-back"></div>
+                <div class="home-gallery-panel home-gallery-panel-front"></div>
+
+                <section class="home-gallery" data-home-carousel aria-label="Homepage Carousel">
+                    <div class="home-gallery-viewport" data-home-viewport>
+                        <div class="home-gallery-track" data-home-track>
+                            <article class="home-gallery-slide" data-home-slide>
+                                <img src="assets/images/shouye2.jpg?v=<%= shouye2Version %>" alt="Psychology service slide" draggable="false">
+                            </article>
+                            <article class="home-gallery-slide" data-home-slide>
+                                <img src="assets/images/shouye3.png?v=<%= shouye3Version %>" alt="Emotional healing slide" draggable="false">
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="home-gallery-dots" aria-label="Carousel Navigation">
+                        <button class="home-gallery-dot is-active" type="button" data-home-dot="0" aria-label="Show slide 1" aria-pressed="true"></button>
+                        <button class="home-gallery-dot" type="button" data-home-dot="1" aria-label="Show slide 2" aria-pressed="false"></button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-service-showcase">
+        <div class="container">
+            <div class="home-service-intro">
+                <h2>&#19987;&#19994;&#24515;&#29702;&#26381;&#21153;</h2>
+                <p>&#38024;&#23545;&#24773;&#32490;&#21387;&#21147;&#12289;&#20146;&#23494;&#20851;&#31995;&#12289;&#20010;&#20154;&#25104;&#38271;&#12289;&#23478;&#24237;&#25903;&#25345;&#31561;&#19981;&#21516;&#22330;&#26223;&#65292;&#25552;&#20379;&#26356;&#28201;&#21644;&#12289;&#26356;&#36148;&#36817;&#30495;&#23454;&#38656;&#27714;&#30340;&#38468;&#20276;&#24335;&#26381;&#21153;&#20837;&#21475;&#12290;</p>
+            </div>
+
+            <div class="home-service-grid">
+                <article class="home-service-tile theme-blue">
+                    <span class="home-service-icon" aria-hidden="true">&#21672;</span>
+                    <h3>&#24515;&#29702;&#21672;&#35810;</h3>
+                    <p>&#22260;&#32469;&#24773;&#32490;&#22256;&#25200;&#12289;&#21387;&#21147;&#35843;&#33410;&#19982;&#20851;&#31995;&#38382;&#39064;&#65292;&#25552;&#20379;&#26356;&#26377;&#38024;&#23545;&#24615;&#30340;&#25903;&#25345;&#19982;&#26786;&#29702;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-gold">
+                    <span class="home-service-icon" aria-hidden="true">&#35838;</span>
+                    <h3>&#24515;&#29702;&#35838;&#31243;</h3>
+                    <p>&#20174;&#20837;&#38376;&#21040;&#36827;&#38454;&#25972;&#29702;&#24120;&#35265;&#35758;&#39064;&#65292;&#24110;&#21161;&#20320;&#24490;&#24207;&#28176;&#36827;&#22320;&#29702;&#35299;&#33258;&#24049;&#12289;&#23398;&#20064;&#33258;&#21161;&#26041;&#27861;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-olive">
+                    <span class="home-service-icon" aria-hidden="true">&#20276;</span>
+                    <h3>&#38468;&#20276;&#25903;&#25345;</h3>
+                    <p>&#22312;&#32447;&#19979;&#21333;&#27425;&#21672;&#35810;&#20043;&#22806;&#65292;&#34917;&#19978;&#26085;&#24120;&#29983;&#27963;&#37324;&#26356;&#36731;&#12289;&#26356;&#25345;&#32493;&#30340;&#25903;&#25345;&#19982;&#34920;&#36798;&#31354;&#38388;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-violet">
+                    <span class="home-service-icon" aria-hidden="true">AI</span>
+                    <h3>AI &#21672;&#35810;&#21161;&#29702;</h3>
+                    <p>24 &#23567;&#26102;&#25552;&#20379;&#22522;&#30784;&#38468;&#20276;&#19982;&#38382;&#39064;&#26786;&#29702;&#65292;&#35753;&#20320;&#22312;&#24819;&#24320;&#21475;&#30340;&#26102;&#20505;&#33021;&#31435;&#21051;&#24320;&#22987;&#23545;&#35805;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-rose">
+                    <span class="home-service-icon" aria-hidden="true">&#28909;</span>
+                    <h3>&#20813;&#36153;&#28909;&#32447;</h3>
+                    <p>&#25972;&#21512;&#32039;&#24613;&#25903;&#25345;&#19982;&#20844;&#24320;&#27714;&#21161;&#20837;&#21475;&#65292;&#24110;&#21161;&#29992;&#25143;&#22312;&#38656;&#35201;&#26102;&#24555;&#36895;&#25214;&#21040;&#26356;&#29616;&#23454;&#30340;&#24110;&#21161;&#36164;&#28304;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-indigo">
+                    <span class="home-service-icon" aria-hidden="true">&#20225;</span>
+                    <h3>&#20225;&#19994;&#26381;&#21153;</h3>
+                    <p>&#25903;&#25345;&#21592;&#24037;&#24773;&#32490;&#20851;&#24576;&#12289;&#24515;&#29702;&#20581;&#24247;&#27963;&#21160;&#19982;&#26085;&#24120;&#20943;&#21387;&#22330;&#26223;&#65292;&#25552;&#21319;&#22242;&#38431;&#30340;&#24674;&#22797;&#33410;&#22863;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-mint">
+                    <span class="home-service-icon" aria-hidden="true">&#21307;</span>
+                    <h3>&#31934;&#31070;&#31185;&#39038;&#38382;</h3>
+                    <p>&#24403;&#29992;&#25143;&#38656;&#35201;&#36827;&#19968;&#27493;&#20102;&#35299;&#21307;&#30103;&#25903;&#25345;&#36335;&#24452;&#26102;&#65292;&#25552;&#20379;&#26356;&#28165;&#26224;&#30340;&#36716;&#20171;&#26041;&#21521;&#19982;&#23601;&#21307;&#25552;&#31034;&#12290;</p>
+                </article>
+
+                <article class="home-service-tile theme-peach">
+                    <span class="home-service-icon" aria-hidden="true">&#27979;</span>
+                    <h3>&#24515;&#29702;&#27979;&#35797;</h3>
+                    <p>&#36890;&#36807;&#36731;&#37327;&#27979;&#35780;&#19982;&#33258;&#25105;&#35266;&#23519;&#24037;&#20855;&#65292;&#24110;&#21161;&#20320;&#26356;&#20855;&#20307;&#22320;&#35748;&#35782;&#24403;&#19979;&#30340;&#29366;&#24577;&#19982;&#21464;&#21270;&#12290;</p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
