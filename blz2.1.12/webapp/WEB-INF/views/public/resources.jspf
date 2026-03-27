@@ -1,0 +1,151 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-card resource-hero-card">
+                <div class="section-label">Mental Health Directory</div>
+                <h1>资源中心</h1>
+                <p>这里整理了公开可查的心理医生信息，以及适合继续阅读的心理相关文章。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Doctor Directory</div>
+                <h2>心理医生信息</h2>
+            </div>
+
+            <div class="doctor-directory">
+                <article class="info-card doctor-card">
+                    <div class="doctor-photo-wrap">
+                        <img class="doctor-photo" src="assets/images/doctors/qu-shan.jpg" alt="曲姗医生照片" loading="lazy">
+                    </div>
+                    <div class="doctor-card-body">
+                        <span class="card-tag">北京大学人民医院</span>
+                        <h3>曲姗</h3>
+                        <p class="doctor-role">副主任医师 | 医学心理科</p>
+                        <p>擅长抑郁、焦虑、身心问题与失眠相关评估和治疗。</p>
+                        <ul class="doctor-contact-list">
+                            <li>公开电话：医学心理科 88324543</li>
+                            <li>医院总机：88326666</li>
+                            <li>地址：北京市西直门南大街 11 号</li>
+                        </ul>
+                        <div class="doctor-actions">
+                            <a class="link-btn link-secondary" href="https://www.pkuph.cn/Article/Index/teamList/id/11205.html" target="_blank" rel="noreferrer noopener">查看官方简介</a>
+                            <a class="link-btn link-ghost" href="https://www.pkuph.cn/jsk_department.html" target="_blank" rel="noreferrer noopener">查看科室页面</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="info-card doctor-card">
+                    <div class="doctor-photo-wrap">
+                        <img class="doctor-photo" src="assets/images/doctors/xie-zhijuan.jpg" alt="谢稚鹃医生照片" loading="lazy">
+                    </div>
+                    <div class="doctor-card-body">
+                        <span class="card-tag">北京大学人民医院</span>
+                        <h3>谢稚鹃</h3>
+                        <p class="doctor-role">副主任医师 | 医学心理科</p>
+                        <p>公开专长覆盖焦虑、抑郁、失眠、身心疾病与心理治疗。</p>
+                        <ul class="doctor-contact-list">
+                            <li>公开电话：医学心理科 88324543</li>
+                            <li>医院总机：88326666</li>
+                            <li>地址：北京市西直门南大街 11 号</li>
+                        </ul>
+                        <div class="doctor-actions">
+                            <a class="link-btn link-secondary" href="https://www.pkuph.cn/Article/Index/teamList/id/11206.html" target="_blank" rel="noreferrer noopener">查看官方简介</a>
+                            <a class="link-btn link-ghost" href="https://www.pkuph.cn/jsk_department.html" target="_blank" rel="noreferrer noopener">查看科室页面</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="info-card doctor-card">
+                    <div class="doctor-photo-wrap">
+                        <img class="doctor-photo" src="assets/images/doctors/wang-zhen.jpg" alt="王振医生照片" loading="lazy">
+                    </div>
+                    <div class="doctor-card-body">
+                        <span class="card-tag">上海市精神卫生中心</span>
+                        <h3>王振</h3>
+                        <p class="doctor-role">主任医师 | 副院长</p>
+                        <p>长期从事强迫症、心理应激相关障碍与焦虑障碍的临床和研究工作。</p>
+                        <ul class="doctor-contact-list">
+                            <li>公开邮箱：wangzhen@smhc.org.cn</li>
+                            <li>医院总机：021-32100600</li>
+                            <li>地址：上海市徐汇区宛平南路 600 号</li>
+                        </ul>
+                        <div class="doctor-actions">
+                            <a class="link-btn link-secondary" href="https://www.smhc.org.cn/keylab/Data/View/181" target="_blank" rel="noreferrer noopener">查看官方简介</a>
+                            <a class="link-btn link-ghost" href="https://www.smhc.org.cn/" target="_blank" rel="noreferrer noopener">查看医院主页</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="info-card doctor-card">
+                    <div class="doctor-photo-wrap">
+                        <img class="doctor-photo" src="assets/images/doctors/fan-qing.jpg" alt="范青医生照片" loading="lazy">
+                    </div>
+                    <div class="doctor-card-body">
+                        <span class="card-tag">上海市精神卫生中心</span>
+                        <h3>范青</h3>
+                        <p class="doctor-role">主任医师 | 康复科主任</p>
+                        <p>研究方向集中在强迫症及相关心理障碍，也长期从事焦虑和抑郁障碍研究。</p>
+                        <ul class="doctor-contact-list">
+                            <li>公开邮箱：fanqing@smhc.org.cn</li>
+                            <li>医院总机：021-32100600</li>
+                            <li>地址：上海市徐汇区宛平南路 600 号</li>
+                        </ul>
+                        <div class="doctor-actions">
+                            <a class="link-btn link-secondary" href="https://www.smhc.org.cn/keylab/Data/View/404" target="_blank" rel="noreferrer noopener">查看官方简介</a>
+                            <a class="link-btn link-ghost" href="https://www.smhc.org.cn/" target="_blank" rel="noreferrer noopener">查看医院主页</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Reading List</div>
+                <h2>心理相关文章推荐</h2>
+                <p>下面是医院、卫健系统和教育系统公开页面中的延伸阅读内容。</p>
+            </div>
+
+            <div class="article-directory">
+                <article class="faq-card article-card">
+                    <span class="card-tag">北京大学人民医院</span>
+                    <h3>医学心理科：抑郁与焦虑的系统化诊疗说明</h3>
+                    <p>适合先了解正规医疗路径，再决定是否挂号或进一步就医的人。</p>
+                    <div class="article-meta">来源：北京大学人民医院医学心理科公开页面。</div>
+                    <a class="link-btn link-secondary" href="https://www.pkuph.cn/jsk_department.html" target="_blank" rel="noreferrer noopener">阅读全文</a>
+                </article>
+
+                <article class="faq-card article-card">
+                    <span class="card-tag">上海市精神卫生中心</span>
+                    <h3>冥想有助睡眠，抵抗焦虑抑郁</h3>
+                    <p>从研究结果出发，解释冥想为何可能改善睡眠并缓解焦虑抑郁。</p>
+                    <div class="article-meta">来源：上海市重性精神病重点实验室公开页面。</div>
+                    <a class="link-btn link-secondary" href="https://www.smhc.org.cn/keylab/Data/View/454" target="_blank" rel="noreferrer noopener">阅读全文</a>
+                </article>
+
+                <article class="faq-card article-card">
+                    <span class="card-tag">北京市卫健委转载科普</span>
+                    <h3>焦虑、抑郁与睡眠为什么会互相影响</h3>
+                    <p>适合想了解睡眠和情绪之间双向关系，以及何时需要就医的人。</p>
+                    <div class="article-meta">来源：北京佑安医院公开科普文章。</div>
+                    <a class="link-btn link-secondary" href="https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202509/t20250924_4209419.html" target="_blank" rel="noreferrer noopener">阅读全文</a>
+                </article>
+
+                <article class="faq-card article-card">
+                    <span class="card-tag">教育部</span>
+                    <h3>关注学生心理健康，完善精神卫生诊疗体系</h3>
+                    <p>适合作为学生、家长或校园心理支持主题的扩展阅读。</p>
+                    <div class="article-meta">来源：教育部公开页面。</div>
+                    <a class="link-btn link-secondary" href="https://www.moe.gov.cn/jyb_xwfb/moe_2082/2024/2024_zl03/202402/t20240227_1116992.html" target="_blank" rel="noreferrer noopener">阅读全文</a>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>

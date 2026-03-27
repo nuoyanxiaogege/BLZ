@@ -1,0 +1,182 @@
+<main class="about-page">
+    <section class="page-hero">
+        <div class="container">
+            <div class="about-hero-grid">
+                <div class="page-hero-card about-hero-copy">
+                    <div class="section-label">About The Platform</div>
+                    <h1>我们把心理支持做成一个更容易开始，也更容易坚持的产品入口。</h1>
+                    <p>
+                        与单纯的内容站不同，心晴疗愈既要承担官网展示功能，也要承担产品入口功能。
+                        这意味着平台介绍页不只是讲理念，还要帮助用户判断：这是不是适合我，我可以从哪里开始，
+                        以及什么时候应该转向更现实的帮助。
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="link-btn link-primary" href="programs.jsp">查看疗愈方案</a>
+                        <a class="link-btn link-ghost" href="resources.jsp">浏览资源中心</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <span class="pill">可解释</span>
+                        <span class="pill">可开始</span>
+                        <span class="pill">可坚持</span>
+                        <span class="pill">可升级</span>
+                    </div>
+                </div>
+
+                <div class="hero-card about-hero-panel">
+                    <div class="about-panel-head">
+                        <span class="card-tag">Platform Shape</span>
+                        <h2>它既不是只讲理念的介绍页，也不是一上来就要求投入很多精力的复杂工具。</h2>
+                        <p>平台更像一个温和的中间层，先降低开始门槛，再建立信任，再把用户带向更合适的支持路径。</p>
+                    </div>
+
+                    <div class="about-panel-grid">
+                        <article class="about-mini-card">
+                            <strong>先开始</strong>
+                            <span>给用户一个立刻能点击的入口，而不是一堆平级信息。</span>
+                        </article>
+                        <article class="about-mini-card">
+                            <strong>先理解</strong>
+                            <span>让用户明白平台能做什么，不能做什么，适合哪些人使用。</span>
+                        </article>
+                        <article class="about-mini-card">
+                            <strong>先信任</strong>
+                            <span>边界、转介和公开资源说明，本身就是体验的一部分。</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="details-grid about-story-grid">
+                <article class="panel-card about-story-card">
+                    <div class="section-label">How It Works</div>
+                    <h2>平台如何陪用户走一段</h2>
+                    <ol class="timeline">
+                        <li>
+                            <span class="timeline-badge">1</span>
+                            <div>
+                                <h3>先稳定当下</h3>
+                                <p>先给用户一个可以立刻开始的动作，例如 AI 陪伴、轻量测评或呼吸练习。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="timeline-badge">2</span>
+                            <div>
+                                <h3>再整理问题</h3>
+                                <p>把模糊的情绪和需求整理成更具体的状态、线索和下一步计划。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="timeline-badge">3</span>
+                            <div>
+                                <h3>需要时升级支持</h3>
+                                <p>当平台不再适合当前问题时，清楚地把用户带向资源中心、转介或现实帮助。</p>
+                            </div>
+                        </li>
+                    </ol>
+                </article>
+
+                <div class="about-proof-stack">
+                    <article class="metric-card warm about-proof-card">
+                        <span class="card-tag">入口策略</span>
+                        <strong>低门槛开始</strong>
+                        <p>先让用户做一件很小但真实有帮助的事，而不是先理解完整系统。</p>
+                    </article>
+
+                    <article class="metric-card cool about-proof-card">
+                        <span class="card-tag">产品角色</span>
+                        <strong>陪伴到转介</strong>
+                        <p>平台既提供情绪陪伴，也负责在边界出现时给出更现实的下一步。</p>
+                    </article>
+
+                    <article class="metric-card purple about-proof-card">
+                        <span class="card-tag">体验原则</span>
+                        <strong>解释与信任并重</strong>
+                        <p>只有把使用边界说清楚，用户才会更愿意开始，也更知道什么时候继续。</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Audience & Boundaries</div>
+                <h2>适合谁，也要说明什么时候不该只停留在平台里</h2>
+                <p>清晰边界不是“劝退”，而是在帮助用户更快做出判断，也让平台更值得信任。</p>
+            </div>
+
+            <div class="grid-2 about-boundary-grid">
+                <article class="faq-card about-boundary-card">
+                    <span class="card-tag">适合这样的人</span>
+                    <h3>平台更适合这些场景</h3>
+                    <ul class="about-feature-list">
+                        <li>想先从低门槛方式开始梳理情绪，而不是直接进入复杂流程。</li>
+                        <li>需要一个从官网到产品入口连续衔接的心理支持体验。</li>
+                        <li>想先尝试自助、陪伴和轻量工具，再决定是否继续深入。</li>
+                        <li>希望在平台里就能看到现实资源、边界说明和下一步路径。</li>
+                    </ul>
+                </article>
+
+                <article class="faq-card about-boundary-card about-boundary-card-alert">
+                    <span class="card-tag">边界说明</span>
+                    <h3>这些时候应该更快转向现实帮助</h3>
+                    <ul class="about-feature-list about-feature-list-alert">
+                        <li>需要更明确的临床诊疗、药物或现实紧急支持时。</li>
+                        <li>已经很清楚自己需要医院、医生或线下帮助，而不是继续在平台里探索时。</li>
+                        <li>单纯的陪伴、记录和轻量工具已经不足以回应当前困难时。</li>
+                        <li>需要更具持续性、现实可执行的专业支持路径时。</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Core Principles</div>
+                <h2>这三个原则决定了平台的语气、结构和使用方式</h2>
+                <p>它们不是抽象口号，而是会直接影响首页入口、模块组织、说明文案和资源出口的产品规则。</p>
+            </div>
+
+            <div class="grid-3 about-principles-grid">
+                <article class="info-card about-principle-card">
+                    <span class="card-tag">理念一</span>
+                    <h3>先稳定，再深入</h3>
+                    <p>平台优先提供可立即开始的支持动作，而不是一上来就把用户带进复杂流程。</p>
+                </article>
+
+                <article class="info-card about-principle-card">
+                    <span class="card-tag">理念二</span>
+                    <h3>先陪伴，再转介</h3>
+                    <p>当问题超出平台边界时，再清楚引导用户走向更专业的帮助。</p>
+                </article>
+
+                <article class="info-card about-principle-card">
+                    <span class="card-tag">理念三</span>
+                    <h3>先建立信任，再鼓励使用</h3>
+                    <p>官网里的介绍、FAQ 和边界说明，本身就是产品体验的一部分。</p>
+                </article>
+            </div>
+
+            <div class="cta-banner about-cta-banner">
+                <div>
+                    <h3>先从适合你的入口开始，而不是一次理解全部功能。</h3>
+                    <p>如果你更想先看平台能力结构，可以去疗愈方案；如果你更需要现实帮助路径，可以直接去资源中心。</p>
+                </div>
+
+                <div class="section-actions">
+                    <a class="link-btn link-primary" href="programs.jsp">去看疗愈方案</a>
+                    <a class="link-btn link-secondary" href="resources.jsp">查看现实资源</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

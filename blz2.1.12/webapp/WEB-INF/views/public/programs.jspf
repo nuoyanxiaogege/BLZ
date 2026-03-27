@@ -1,0 +1,258 @@
+<main class="programs-page">
+    <section class="page-hero">
+        <div class="container">
+            <div class="programs-hero-grid">
+                <div class="page-hero-card programs-hero-copy">
+                    <div class="section-label">Healing Programs</div>
+                    <h1>把心理支持拆成几块真正愿意每天使用的小模块。</h1>
+                    <p>
+                        疗愈方案页不只是功能目录，而是帮助用户理解：进入平台后该从哪一步开始，
+                        哪些模块适合当下状态，以及怎样把支持变成一个不会太累、但能持续下去的节奏。
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="link-btn link-primary" href="register.jsp">注册开始体验</a>
+                        <a class="link-btn link-ghost" href="chat.jsp?new=1">先试试 AI 陪伴</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <span class="pill">先稳定当下</span>
+                        <span class="pill">再看清状态</span>
+                        <span class="pill">逐步形成节奏</span>
+                    </div>
+                </div>
+
+                <div class="hero-card programs-journey-card">
+                    <div class="section-label">Suggested Journey</div>
+                    <h2>不是所有模块一起用，而是按当下状态选一小步。</h2>
+
+                    <div class="programs-journey-steps">
+                        <article class="programs-journey-step">
+                            <strong>01</strong>
+                            <h3>先稳定</h3>
+                            <p>当情绪很满时，先从 AI 陪伴、呼吸或轻量动作开始。</p>
+                        </article>
+
+                        <article class="programs-journey-step">
+                            <strong>02</strong>
+                            <h3>再梳理</h3>
+                            <p>用测评、签到和记录把模糊感受整理成更清楚的线索。</p>
+                        </article>
+
+                        <article class="programs-journey-step">
+                            <strong>03</strong>
+                            <h3>再持续</h3>
+                            <p>通过支持计划和资源中心，把一次开始变成能反复使用的路径。</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Three Phases</div>
+                <h2>按阶段理解平台，比按功能名称理解更轻松</h2>
+                <p>用户不是在找“六个功能”，而是在找“现在最适合我的下一步”。</p>
+            </div>
+
+            <div class="programs-stage-grid">
+                <article class="panel-card program-stage-card">
+                    <span class="card-tag">Stage 01</span>
+                    <h3>先稳定当下</h3>
+                    <p>先提供轻量、低门槛、可立刻开始的动作，帮助用户把注意力从混乱拉回到当下。</p>
+                    <div class="program-stage-tools">
+                        <span class="mini-pill">AI 陪伴</span>
+                        <span class="mini-pill">呼吸练习</span>
+                    </div>
+                </article>
+
+                <article class="panel-card program-stage-card">
+                    <span class="card-tag">Stage 02</span>
+                    <h3>再看清状态</h3>
+                    <p>把“我最近不太对劲”拆成更容易观察和回看的状态、记录和变化轨迹。</p>
+                    <div class="program-stage-tools">
+                        <span class="mini-pill">情绪签到</span>
+                        <span class="mini-pill">心理测评</span>
+                        <span class="mini-pill">疗愈记录</span>
+                    </div>
+                </article>
+
+                <article class="panel-card program-stage-card">
+                    <span class="card-tag">Stage 03</span>
+                    <h3>形成可持续支持</h3>
+                    <p>用支持计划和资源中心帮助用户把一次尝试，慢慢变成更稳定的长期使用节奏。</p>
+                    <div class="program-stage-tools">
+                        <span class="mini-pill">支持计划</span>
+                        <span class="mini-pill">资源中心</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Core Modules</div>
+                <h2>六个核心模块，分别回应不同类型的需要</h2>
+                <p>把模块放在同一页，不是为了让用户全都使用，而是为了帮助用户快速找到最合适的起点。</p>
+            </div>
+
+            <div class="program-module-grid">
+                <article class="info-card program-module-card tone-cool">
+                    <div class="program-module-top">
+                        <span class="card-tag">01</span>
+                        <span class="program-module-type">Daily Check-in</span>
+                    </div>
+                    <h3>情绪签到</h3>
+                    <p>帮助用户快速识别今天的情绪状态，降低开始门槛，也为后续观察提供参照。</p>
+                    <div class="program-module-meta">
+                        <span>30 秒开始</span>
+                        <span>适合每天使用</span>
+                    </div>
+                </article>
+
+                <article class="info-card program-module-card tone-warm">
+                    <div class="program-module-top">
+                        <span class="card-tag">02</span>
+                        <span class="program-module-type">Breathing</span>
+                    </div>
+                    <h3>呼吸练习</h3>
+                    <p>用 1 分钟左右的轻量动作，把抽象支持变成可以立刻感受到的身体节奏。</p>
+                    <div class="program-module-meta">
+                        <span>低压力</span>
+                        <span>适合情绪很满时</span>
+                    </div>
+                </article>
+
+                <article class="info-card program-module-card tone-soft">
+                    <div class="program-module-top">
+                        <span class="card-tag">03</span>
+                        <span class="program-module-type">Journaling</span>
+                    </div>
+                    <h3>疗愈记录</h3>
+                    <p>把模糊的情绪变成可回看、可整理的文字线索，帮助用户更具体地理解自己。</p>
+                    <div class="program-module-meta">
+                        <span>适合慢慢写</span>
+                        <span>帮助整理感受</span>
+                    </div>
+                </article>
+
+                <article class="info-card program-module-card tone-mint">
+                    <div class="program-module-top">
+                        <span class="card-tag">04</span>
+                        <span class="program-module-type">Plan</span>
+                    </div>
+                    <h3>支持计划</h3>
+                    <p>把“我想好起来”拆成今天真的能完成的小步骤，让恢复不再只停留在愿望层面。</p>
+                    <div class="program-module-meta">
+                        <span>微小下一步</span>
+                        <span>更适合持续</span>
+                    </div>
+                </article>
+
+                <article class="info-card program-module-card tone-gold">
+                    <div class="program-module-top">
+                        <span class="card-tag">05</span>
+                        <span class="program-module-type">Resources</span>
+                    </div>
+                    <h3>资源中心</h3>
+                    <p>提供 FAQ、边界说明和现实资源，让用户在需要时更快转向公开可查的帮助路径。</p>
+                    <div class="program-module-meta">
+                        <span>边界更清楚</span>
+                        <span>方便继续了解</span>
+                    </div>
+                </article>
+
+                <article class="info-card program-module-card tone-violet">
+                    <div class="program-module-top">
+                        <span class="card-tag">06</span>
+                        <span class="program-module-type">Companion AI</span>
+                    </div>
+                    <h3>AI 陪伴</h3>
+                    <p>通过对话入口提供更自然的陪伴式交流体验，让用户在想开口的时候能立刻开始。</p>
+                    <div class="program-module-meta">
+                        <span>24 小时入口</span>
+                        <span>适合先表达</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="details-grid programs-detail-grid">
+                <article class="faq-card programs-routine-card">
+                    <div class="section-label">A Gentle Routine</div>
+                    <h2>一个轻量又不会太累的使用顺序</h2>
+                    <ol class="timeline">
+                        <li>
+                            <span class="timeline-badge">1</span>
+                            <div>
+                                <h3>先签到或先开口</h3>
+                                <p>当你不知道从哪里开始时，先做情绪签到，或者直接进入 AI 陪伴对话。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="timeline-badge">2</span>
+                            <div>
+                                <h3>再做一个轻量动作</h3>
+                                <p>呼吸练习、短记录或一次测评，可以帮助你从感受走向更具体的观察。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="timeline-badge">3</span>
+                            <div>
+                                <h3>把下一步留给明天的自己</h3>
+                                <p>支持计划让每次使用都能留下一个小小但可继续的动作，而不是到这里就结束。</p>
+                            </div>
+                        </li>
+                    </ol>
+                </article>
+
+                <article class="panel-card programs-choice-card">
+                    <div class="section-label">Choose By State</div>
+                    <h2>如果你现在是这种状态，可以先这样用</h2>
+
+                    <div class="program-choice-list">
+                        <article class="program-choice-item">
+                            <h3>想说出来，但不想解释太多</h3>
+                            <p>先用 AI 陪伴把感受说出来，再回到支持计划整理下一步。</p>
+                        </article>
+
+                        <article class="program-choice-item">
+                            <h3>觉得最近不太对劲，但说不清哪里不对</h3>
+                            <p>先从情绪签到和轻量测评开始，把模糊感受整理成可观察的状态。</p>
+                        </article>
+
+                        <article class="program-choice-item">
+                            <h3>已经开始想改善，但总是断断续续</h3>
+                            <p>优先用支持计划和疗愈记录，把恢复拆成更小、更能坚持的动作。</p>
+                        </article>
+
+                        <article class="program-choice-item">
+                            <h3>已经意识到自己更需要现实帮助</h3>
+                            <p>直接进入资源中心，查看公开信息、边界说明和更现实的继续求助路径。</p>
+                        </article>
+                    </div>
+                </article>
+            </div>
+
+            <div class="cta-banner programs-cta-banner">
+                <div>
+                    <h3>把支持拆小一点，用户才更容易真的开始。</h3>
+                    <p>如果你已经知道自己想先试哪条路径，现在就可以注册进入；如果你还想先了解平台理念，可以回到平台介绍页。</p>
+                </div>
+
+                <div class="section-actions">
+                    <a class="link-btn link-primary" href="register.jsp">注册开始体验</a>
+                    <a class="link-btn link-secondary" href="about.jsp">返回平台介绍</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
